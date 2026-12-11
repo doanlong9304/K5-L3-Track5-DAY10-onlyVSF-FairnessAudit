@@ -8,10 +8,10 @@ Thước đo chọn trong: DI, EO, EOdds, PP. Lý do một câu, theo cây chọ
 
 | Vai | Thước đo | Lý do |
 |---|---|---|
-| Ứng viên ở tỉnh lân cận | … | … |
-| Trưởng phòng tuyển dụng | … | … |
-| Pháp chế | … | … |
-| Giám đốc vận hành | … | … |
+| Ứng viên ở tỉnh lân cận | EO | Được duyệt mở ra cơ hội việc làm, nên tôi muốn ứng viên đủ điều kiện ở tỉnh lân cận có cơ hội được duyệt ngang với ứng viên đủ điều kiện ở các khu vực khác. |
+| Trưởng phòng tuyển dụng | PP | Tôi muốn tỷ lệ thực sự đủ điều kiện trong số người được duyệt tương đương giữa các nhóm, vì duyệt nhầm làm tăng khối lượng xác minh và đào tạo. |
+| Pháp chế | DI | Tôi muốn so tỷ lệ duyệt thấp nhất với tỷ lệ cao nhất giữa các nhóm để phát hiện nhóm có ít cơ hội tiếp cận việc làm hơn. |
+| Giám đốc vận hành | EOdds | Tôi muốn so cả tỷ lệ duyệt đúng và duyệt nhầm giữa các nhóm, vì từ chối người đủ điều kiện làm mất tài xế phù hợp, còn duyệt người chưa đủ điều kiện có thể ảnh hưởng đến an toàn. |
 
 ## 1 · Giao thoa
 
