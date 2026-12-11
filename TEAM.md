@@ -12,7 +12,7 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 |---:|---|---|---|---|
 | 1 | doanlong9304 | Đoàn Gia Long | 2A202603443 | Lab 10: chu trình 1 biến đại diện (`ngay-10/bien-dai-dien.csv`), chu trình 2 tính tay (`ngay-10/tinh-tay.md`), chu trình 3 thư từ chối (`ngay-10/thu-tu-choi.md`); Phần B mục 0 thẻ vai và mục 1–6 (`ngay-10/lab-10-phan-b/tra-loi.md`, `ket-qua/` của Phần B). Chép bản capstone Ngày 9 vào `capstone/` cho Checkpoint 2. |
 | 2 | CapybaraSlayer96 | Đoàn Xuân Duy Bảo | 2A202603858 | Lab 10 Phần A (mạch 2): mô hình gốc v1 và chọn chỉ số DI, ngưỡng 0.8 (`ngay-10/kiem-dinh.md` mục 1–2); giảm thiểu bằng bỏ biến, huấn luyện v2 (`ngay-10/dac-trung-v2.txt`, `ket-qua/v1-*`, `ket-qua/v2-*`, mục 3); giải thích hồ sơ H00902 (mục 4); model card mục 1–7 (`capstone/khung-ai/model-card.md`); đề xuất cho Ủy ban (mục 5); ghi chép `ngay-10/lab-10.md`. |
-| 3 | | | | |
+| 3 | iat-123 | Trần Văn Tài | 2A202603506 | Checkpoint 2: model card mục 8–10 (`capstone/khung-ai/model-card.md`), mục "Công bằng và minh bạch của mô hình" trong `capstone/van-hanh/charter-v0.md`, phiếu `capstone/checkpoint-2.md` (soát chéo A10, điểm yếu nhất); chép bản capstone Ngày 9 (sổ đăng ký, chính sách AI, đánh giá tác động, mục "Bộ máy quản trị AI") vào fork Ngày 10. |
 
 ## Vai trong ba chu trình và Lab 10
 
@@ -30,10 +30,10 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình đã làm cùng một điều mình học được.
 
-### @ten-github
+### @iat-123
 
-- Việc đã làm:
-- Điều học được:
+- Việc đã làm: viết mục 8–10 model card DriverFast v2 (rủi ro đạo đức, khuyến cáo, tóm tắt cho ứng viên), mục "Công bằng và minh bạch của mô hình" trong Charter, phiếu `checkpoint-2.md` với soát chéo A10, và chép bản capstone Ngày 9 vào fork này.
+- Điều học được: DI đạt 0.8 vẫn không bắt được việc nữ bị bỏ sót nhiều hơn (TPR 0.62 so với 0.74), nên cần thêm ngưỡng cho EO; không áp DI cho nhóm quá nhỏ (n = 40). Một hệ thống có thể khớp ở nhiều file mà vẫn thiếu đánh giá tác động riêng.
 
 ### @doanlong9304
 
