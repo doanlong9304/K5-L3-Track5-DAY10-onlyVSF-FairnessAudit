@@ -11,7 +11,8 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
 | 1 | doanlong9304 | Đoàn Gia Long | 2A202603443 | Lab 10: chu trình 1 biến đại diện (`ngay-10/bien-dai-dien.csv`), chu trình 2 tính tay (`ngay-10/tinh-tay.md`), chu trình 3 thư từ chối (`ngay-10/thu-tu-choi.md`); Phần B mục 0 thẻ vai và mục 1–6 (`ngay-10/lab-10-phan-b/tra-loi.md`, `ket-qua/` của Phần B). Chép bản capstone Ngày 9 vào `capstone/` cho Checkpoint 2. |
-| 2 | | | | |
+| 2 | CapybaraSlayer96 | Đoàn Xuân Duy Bảo | 2A202603858 | Lab 10 Phần A (mạch 2): mô hình gốc v1 và chọn chỉ số DI, ngưỡng 0.8 (`ngay-10/kiem-dinh.md` mục 1–2); giảm thiểu bằng bỏ biến, huấn luyện v2 (`ngay-10/dac-trung-v2.txt`, `ket-qua/v1-*`, `ket-qua/v2-*`, mục 3); giải thích hồ sơ H00902 (mục 4); model card mục 1–7 (`capstone/khung-ai/model-card.md`); đề xuất cho Ủy ban (mục 5); ghi chép `ngay-10/lab-10.md`. |
+| 3 | | | | |
 
 ## Vai trong ba chu trình và Lab 10
 
@@ -33,3 +34,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - Việc đã làm:
 - Điều học được:
+
+### @CapybaraSlayer96
+
+- Việc đã làm: kiểm định DriverFast v1 và v2 trong Lab 10 Phần A. Chọn DI với ngưỡng 0.8 trước khi giảm thiểu, bỏ năm cột giới tính, tuổi, hôn nhân, khu vực, điện thoại. DI khu vực tăng từ 0.47 lên 0.99, độ chính xác giảm từ 0.708 xuống 0.692. Viết model card mục 1–7 và đề xuất DUYET_CO_DIEU_KIEN.
+- Điều học được: khi nhãn là quyết định cũ đã thiên lệch, "độ chính xác" và các chỉ số so với nhãn (EO, PP) có thể xấu đi đúng lúc mô hình bớt lặp lại thiên lệch. PP khu vực tăng từ 0.01 lên 0.21 sau khi DI đạt ngưỡng, nên phải ghi đủ đánh đổi thay vì chỉ báo chỉ số đẹp.
