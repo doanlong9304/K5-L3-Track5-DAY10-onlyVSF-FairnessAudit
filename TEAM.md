@@ -35,6 +35,11 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 - Việc đã làm:
 - Điều học được:
 
+### @doanlong9304
+
+- Việc đã làm: làm ba chu trình (soát biến đại diện, tính tay DP/EO trên 20 ứng viên, thư từ chối H01232) và Lab 10 Phần B. Ở Phần B, ô thấp nhất của v2 là Nữ × NOI_THANH (impact ratio 0.72), nhưng KTC [0.45, 1.06] chưa đủ để kết luận bất lợi.
+- Điều học được: hai nhóm có thể có cùng tỷ lệ duyệt nhưng cơ hội của người đủ điều kiện vẫn khác nhau. Tôi cần kiểm tra cả biến đại diện, nhóm giao thoa, cỡ mẫu và dữ liệu thiếu trước khi kết luận về công bằng. Tôi cũng thấy rằng các mô hình có độ chính xác gần nhau vẫn có thể quyết định khác nhau cho cùng một hồ sơ, và LLM có thể đổi kết quả khi nhận lại đúng đầu vào. Vì vậy, với mỗi quyết định từ chối, ứng viên cần được giải thích đúng lý do, biết điều gì có thể thay đổi kết quả và có cách yêu cầu người xem xét lại.
+
 ### @CapybaraSlayer96
 
 - Việc đã làm: kiểm định DriverFast v1 và v2 trong Lab 10 Phần A. Chọn DI với ngưỡng 0.8 trước khi giảm thiểu, bỏ năm cột giới tính, tuổi, hôn nhân, khu vực, điện thoại. DI khu vực tăng từ 0.47 lên 0.99, độ chính xác giảm từ 0.708 xuống 0.692. Viết model card mục 1–7 và đề xuất DUYET_CO_DIEU_KIEN.
